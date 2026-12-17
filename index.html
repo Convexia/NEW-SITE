@@ -4,6 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="./support.js"></script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18629566442"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18629566442');
+</script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1906501943854868');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1906501943854868&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 <x-dc>
@@ -604,7 +629,7 @@
       <div style="max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:56px;">
         <div>
           <span style="background:#201EF3;color:#FFFFFF;font-weight:700;font-size:12px;letter-spacing:0.05em;padding:8px 18px;border-radius:8px;display:inline-block;margin-bottom:18px;">{{ t.contactBadge }}</span>
-          <h1 style="font-family: Montserrat; font-weight: 900; font-size: clamp(24px,3.4vw,34px); color: #0B2A63; margin: 0 0 18px; text-transform: uppercase">{{ t.contactH1a }}<br>{{ t.contactH1b }}</h1>
+          <h1 style="font-family: Montserrat; font-weight: 900; font-size: clamp(22px,2.6vw,30px); line-height: 1.05; color: #0B2A63; margin: 0 0 18px; text-transform: uppercase"><span style="display:block;white-space:nowrap;">{{ t.contactH1a }}</span><span style="display:block;white-space:nowrap;font-size:{{ t.contactH1bSize }}em;">{{ t.contactH1b }}</span><span style="display:block;white-space:nowrap;font-size:{{ t.contactH1cSize }}em;">{{ t.contactH1c }}</span></h1>
           <p style="color:#55606E;line-height:1.6;margin:0 0 22px;max-width:340px;">{{ t.contactP }}</p>
           <p style="margin:0 0 10px;font-weight:700;"><a href="mailto:sales@convexia.com" style="color:#201EF3;">✉ sales@convexia.com</a></p>
           <p style="margin:0;font-weight:700;color:#201EF3;">☎ +52 81 2617 4228</p>
@@ -1129,9 +1154,9 @@
 <script type="text/x-dc" data-dc-script data-props="{&quot;glowCycle&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:3,&quot;min&quot;:1,&quot;max&quot;:8,&quot;step&quot;:0.5,&quot;unit&quot;:&quot;s&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Hero button&quot;}}">
 const TR = {
   en: {
-    navServices:'Services', navStorm:'Through the Storm', navAbout:'About Us', navPortfolio:'Portfolio', navTalk:"Let's talk", langFlag:'🇲🇽', langLabel:'SPANISH',
-    heroH1a:'WHERE', heroH1b:'BOLD IDEAS MEET', heroH1c:'MEASURABLE GROWTH',
-    heroSub:'The force that turns creativity into measurable impact',
+    navServices:'Services', navStorm:'Growing with Direction', navAbout:'About Us', navPortfolio:'Portfolio', navTalk:"Let's talk", langFlag:'🇲🇽', langLabel:'SPANISH',
+    heroH1a:'MARKETING THAT', heroH1b:'DRIVES YOUR', heroH1c:'DIGITAL SALES',
+    heroSub:'We are your Revenue Engine: digital marketing, customer care and a sales system that turns leads into customers.',
     heroBtn1:'Discover the impact', heroBtn2:'Know our services',
     s2H1a:"IF YOU\u00b4RE LOOKING FOR RESULTS", s2H1b:"YOU\u00b4RE IN THE RIGHT PLACE",
     s2P1:'We could say we\'re a "marketing agency", but that would be as boring as a static post on a Sunday. We are the buffalo that charges head-first into the storm, a laboratory of ideas where crazy turns into campaigns and real sales.',
@@ -1150,9 +1175,9 @@ const TR = {
     workIntroTitle:'Our Work in Action', workIntroBody:'Discover how we transform customer experience into measurable results',
     workPlayH1a:"WE COULDN\u00b4T AGREE MORE WITH", workPlayH1b:'JEFF BEZOS:',
     workPlayBodyL1:'True growth comes from customer obsession.', workPlayBodyL2:'That idea is at the core of how we design, build', workPlayBodyL3:'and deliver experiences for our clients.',
-    contactBadge:"LET'S TALK", contactH1a:'BOOST YOUR', contactH1b:'CUSTOMER SERVICE', contactP:'Make us your strategic ally to transform customer service into a competitive advantage',
+    contactBadge:"LET'S MAKE IT HAPPEN", contactH1a:'TURN YOUR MARKETING', contactH1b:'INTO A SYSTEM', contactH1c:'THAT SELLS', contactH1bSize:1.58, contactH1cSize:2.04, contactP:'Make us your strategic ally to transform customer service into a competitive advantage',
     formNameLbl:'Name*', formEmailLbl:'Work email*', formServiceLabel:"Select the service you're interested in", formSubmit:'Contact Us', formThanks:'Thank you! We will contact you soon.',
-    stormH1:'THROUGH THE STORM', stormSub:'Stories of resilience, vision, and growth',
+    stormH1:'GROWING WITH DIRECTION', stormSub:'Insights on leadership, culture and customer experience to grow with clarity and purpose',
     readMore:'Read more', prevPage:'Previous', nextPage:'Next', viewsLabel:'views', exploreBrand:'Explore the brand', galleryTitle:'GALLERY',
     footerRights:'\u00a9 2026 Convexia. All rights reserved.',
     cookieText:'We use cookies and similar technologies to make this site work, measure its use and show you relevant ads. Learn more in our', cookieLink:'Privacy Notice', cookieAccept:'Accept cookies', cookieAria:'Cookie notice',
@@ -1167,41 +1192,41 @@ const TR = {
     backBtn:'\u2b05 Back',
   },
   es: {
-    navServices:'Servicios', navStorm:'A Trav\u00e9s de la Tormenta', navAbout:'Nosotros', navPortfolio:'Portafolio', navTalk:'Hablemos', langFlag:'\ud83c\uddfa\ud83c\uddf8', langLabel:'ENGLISH',
-    heroH1a:'DONDE LAS IDEAS', heroH1b:'AUDACES SE ENCUENTRAN', heroH1c:'CON CRECIMIENTO MEDIBLE',
-    heroSub:'La fuerza que convierte la creatividad en impacto medible',
-    heroBtn1:'Descubre el impacto', heroBtn2:'Conoce nuestros servicios',
-    s2H1a:'SI BUSCAS RESULTADOS', s2H1b:'EST\u00c1S EN EL LUGAR CORRECTO',
-    s2P1:'Podr\u00edamos decir que somos una "agencia de marketing", pero eso ser\u00eda tan aburrido como una publicaci\u00f3n est\u00e1tica un domingo. Somos el b\u00fafalo que carga de frente contra la tormenta, un laboratorio de ideas donde lo loco se convierte en campa\u00f1as y ventas reales.',
-    s2P2:'Nuestra esencia no es prometer excelencia, es ejecutarla y multiplicarla en experiencias que generan valor medible.',
-    s3Badge:'QU\u00c9 HACEMOS', s3H1:'TRES FORMAS EN QUE CONVERTIMOS LA ATENCI\u00d3N EN RESULTADOS', s3Sub:'Desde campa\u00f1as que detienen el scroll hasta conversaciones con clientes que venden, esta es la fuerza detr\u00e1s del crecimiento.',
-    c1Badge:'Audaz y un poco loco', c1Title:'MARKETING 360\u00b0', c1Body:'Cualquiera puede publicar fotos bonitas; nosotros creamos experiencias digitales que hacen que la gente deje de hacer scroll y empiece a comprar. En CONVEXIA no buscamos likes, creamos movimientos.',
-    c2Badge:'Conversaciones reales', c2Title:'Atenci\u00f3n al Cliente Multicanal', c2Body:'No somos solo un equipo de servicio al cliente. No leemos guiones, creamos conversaciones reales que hacen que tus clientes regresen y compren de nuevo.',
-    c3Badge:'Cuentas que crecen', c3Title:'CX para E-commerce', c3Body:'Gestionamos el servicio al cliente y la salud de tus cuentas en Amazon, Walmart, Best Buy, Shopify y m\u00e1s, con precisi\u00f3n, velocidad y visi\u00f3n estrat\u00e9gica. No solo mantenemos tus cuentas activas, las hacemos crecer.',
-    s4Badge:'CONFIANZA EN TODOS LOS MARKETPLACES', s4H1a:'EL SOCIO CX DETR\u00c1S', s4H1b:'DE MARCAS E-COMMERCE EXITOSAS',
-    amzTitle:'CX para Vendedores de Amazon', amzStat:'67% m\u00e1s r\u00e1pido que el promedio', amzBody:'Gesti\u00f3n integral de servicio al cliente para vendedores de Amazon: respuestas r\u00e1pidas, operaciones fluidas y salud de cuenta que impulsa las ventas.',
-    wmTitle:'Walmart', wmStat:'100% de cumplimiento, contra 95% requerido', wmBody:'Atenci\u00f3n al cliente a la medida para vendedores de Walmart, garantizando cumplimiento, resoluciones r\u00e1pidas y experiencias que ganan compradores recurrentes.',
-    shTitle:'Shopify', shBody:'Soporte integral para tu tienda Shopify, desde la gesti\u00f3n de pedidos hasta la atenci\u00f3n posventa, convirtiendo compradores primerizos en clientes leales.',
-    s4Closing:'Nos aseguramos de que cada interacci\u00f3n cuente, protegiendo tu reputaci\u00f3n, simplificando tus operaciones e impulsando un crecimiento medible.',
-    s5Badge:'NUESTRO TRABAJO', s5H1:'DESCUBRE C\u00d3MO TRANSFORMAMOS LA EXPERIENCIA DEL CLIENTE EN RESULTADOS MEDIBLES', viewAllBtn:'VER TODO EL PORTAFOLIO',
-    s6Badge:'LO QUE DICEN NUESTROS CLIENTES', s6H1:'TESTIMONIOS REALES DE CLIENTES SATISFECHOS QUE CONF\u00cdAN EN NUESTRO SERVICIO AL CLIENTE',
-    workIntroTitle:'Nuestro Trabajo en Acci\u00f3n', workIntroBody:'Descubre c\u00f3mo transformamos la experiencia del cliente en resultados medibles',
-    workPlayH1a:'NO PODR\u00cdAMOS ESTAR M\u00c1S DE ACUERDO CON', workPlayH1b:'JEFF BEZOS:',
-    workPlayBodyL1:'El verdadero crecimiento viene de la obsesi\u00f3n por el cliente.', workPlayBodyL2:'Esa idea es el centro de c\u00f3mo dise\u00f1amos, construimos', workPlayBodyL3:'y entregamos experiencias para nuestros clientes.',
-    contactBadge:'HABLEMOS', contactH1a:'IMPULSA TU', contactH1b:'SERVICIO AL CLIENTE', contactP:'D\u00e9janos ser tu aliado estrat\u00e9gico para transformar el servicio al cliente en una ventaja competitiva',
-    formNameLbl:'Nombre*', formEmailLbl:'Correo laboral*', formServiceLabel:'Selecciona el servicio que te interesa', formSubmit:'Cont\u00e1ctanos', formThanks:'\u00a1Gracias! Te contactaremos pronto.',
-    stormH1:'A TRAV\u00c9S DE LA TORMENTA', stormSub:'Historias de resiliencia, visi\u00f3n y crecimiento',
-    readMore:'Leer m\u00e1s', prevPage:'Anterior', nextPage:'Siguiente', viewsLabel:'vistas', exploreBrand:'Explora la marca', galleryTitle:'GALER\u00cdA',
+    navServices:'Servicios', navStorm:'Crecer con Dirección', navAbout:'Nosotros', navPortfolio:'Portafolio', navTalk:'Hablemos', langFlag:'\ud83c\uddfa\ud83c\uddf8', langLabel:'ENGLISH',
+    heroH1a:'MARKETING QUE', heroH1b:'IMPULSA TUS', heroH1c:'VENTAS DIGITALES',
+    heroSub:'Somos tu Revenue Engine: marketing digital, atención al cliente y un sistema comercial que convierte prospectos en clientes.',
+    heroBtn1:'Ver resultados', heroBtn2:'Conoce cómo trabajamos',
+    s2H1a:'SI BUSCAS RESULTADOS,', s2H1b:'ESTÁS EN EL LUGAR INDICADO',
+    s2P1:'Podríamos llamarnos "agencia de marketing", pero nos quedaría corto. Somos el búfalo que va de frente contra la tormenta: un equipo que conecta ideas, campañas y ventas para que cada peso que inviertes regrese convertido en clientes.',
+    s2P2:'Construimos un sistema que atrae, atiende, da seguimiento y cierra, y lo medimos en ventas.',
+    s3Badge:'QUÉ HACEMOS', s3H1:'TRES FRENTES PARA QUE TU MARKETING SE CONVIERTA EN VENTAS', s3Sub:'Atraemos al cliente correcto, lo atendemos al instante y lo acompañamos hasta la compra.',
+    c1Badge:'Atraer', c1Title:'MARKETING 360°', c1Body:'Contenido, pauta en Meta y Google y estrategia en redes con un solo objetivo: llevar prospectos calificados a tu negocio. No buscamos likes, buscamos clientes.',
+    c2Badge:'Atender y cerrar', c2Title:'Atención y Seguimiento Multicanal', c2Body:'Respondemos por WhatsApp, redes y correo con personas reales, sin guiones. Con CRM y seguimiento constante, ningún prospecto se enfría y más conversaciones terminan en venta.',
+    c3Badge:'Vender en marketplaces', c3Title:'CX para E-commerce', c3Body:'Cuidamos la atención y la salud de tus cuentas en Amazon, Walmart, Best Buy, Shopify y más. Respuestas rápidas, mejores calificaciones y cuentas que venden más cada mes.',
+    s4Badge:'RESPALDO EN LOS PRINCIPALES MARKETPLACES', s4H1a:'EL EQUIPO QUE HACE CRECER', s4H1b:'LAS VENTAS DE TU E-COMMERCE',
+    amzTitle:'Atención para vendedores de Amazon', amzStat:'67% más rápido que el promedio', amzBody:'Respondemos rápido, resolvemos a tiempo y cuidamos la salud de tu cuenta para que nada frene tus ventas.',
+    wmTitle:'Walmart', wmStat:'100% de cumplimiento, contra 95% requerido', wmBody:'Atención a la medida de los requisitos de Walmart: cumplimiento, resoluciones rápidas y compradores que regresan.',
+    shTitle:'Shopify', shBody:'Acompañamos a tus clientes desde el pedido hasta la posventa, para que su primera compra no sea la última.',
+    s4Closing:'Cada interacción cuenta: protegemos tu reputación, simplificamos tu operación y convertimos el buen servicio en más ventas.',
+    s5Badge:'NUESTRO TRABAJO', s5H1:'MARCAS QUE YA CONVIRTIERON SU MARKETING EN RESULTADOS', viewAllBtn:'VER TODO EL PORTAFOLIO',
+    s6Badge:'LO QUE OPINAN LOS COMPRADORES', s6H1:'UNA BUENA ATENCIÓN SE NOTA EN CADA RESEÑA',
+    workIntroTitle:'Nuestro Trabajo en Acción', workIntroBody:'Mira cómo convertimos cada interacción con tus clientes en ventas.',
+    workPlayH1a:'COINCIDIMOS CON', workPlayH1b:'JEFF BEZOS:',
+    workPlayBodyL1:'El crecimiento real nace de obsesionarse con el cliente.', workPlayBodyL2:'Esa idea guía cómo diseñamos, construimos', workPlayBodyL3:'y operamos cada estrategia para nuestros clientes.',
+    contactBadge:'HAGÁMOSLO REALIDAD', contactH1a:'CONVIERTE TU MARKETING', contactH1b:'EN UN SISTEMA', contactH1c:'QUE SÍ VENDE', contactH1bSize:1.75, contactH1cSize:1.92, contactP:'Cuéntanos a dónde quieres llevar tu negocio y armamos juntos el plan para escalarlo.',
+    formNameLbl:'Nombre*', formEmailLbl:'Correo de trabajo*', formServiceLabel:'¿En qué te podemos ayudar?', formSubmit:'Quiero vender más', formThanks:'¡Gracias! Te escribimos muy pronto.',
+    stormH1:'CRECER CON DIRECCIÓN', stormSub:'Ideas para liderar mejor, vender más y crecer con rumbo.',
+    readMore:'Leer más', prevPage:'Anterior', nextPage:'Siguiente', viewsLabel:'vistas', exploreBrand:'Conoce la marca', galleryTitle:'GALERÍA',
     footerRights:'\u00a9 2026 Convexia. Todos los derechos reservados.',
-    cookieText:'Usamos cookies y tecnolog\u00edas similares para que este sitio funcione, medir su uso y mostrarte publicidad relevante. Conoce m\u00e1s en nuestro', cookieLink:'Aviso de Privacidad', cookieAccept:'Aceptar cookies', cookieAria:'Aviso de cookies',
-    aboutH1:'NOSOTROS', aboutP:'Somos un equipo apasionado de profesionales dedicados a transformar la experiencia del cliente en resultados medibles. Combinamos experiencia humana con tecnolog\u00eda de vanguardia.',
-    buffaloQuote:'"El b\u00fafalo nos recuerda: la verdadera fuerza no est\u00e1 en el tama\u00f1o, sino en la determinaci\u00f3n de seguir avanzando, sin importar la tormenta."',
-    whyBuffaloBadge:'POR QU\u00c9 EL B\u00daFALO', whyBuffaloH2:'DESCUBRE LA HISTORIA Y FILOSOF\u00cdA DETR\u00c1S DE NUESTRO ENFOQUE \u00daNICO EN EXPERIENCIA DEL CLIENTE',
-    whyBuffaloP1:'En la naturaleza, cuando llegan las tormentas, la mayor\u00eda de los animales huyen, prolongando su sufrimiento. El b\u00fafalo hace lo contrario: carga contra la tormenta, enfrentando el viento y la lluvia de frente, sabiendo que as\u00ed llegar\u00e1 m\u00e1s r\u00e1pido a cielos despejados.',
-    whyBuffaloP2:'En CONVEXIA, adoptamos la misma filosof\u00eda. No evitamos los retos; los enfrentamos con fuerza, uni\u00f3n y determinaci\u00f3n. Para nosotros, la Experiencia del Cliente se trata de resiliencia, visi\u00f3n y el valor de transformar la adversidad en crecimiento.',
-    valuesBadge:'NUESTROS VALORES', valuesH2:'LOS PRINCIPIOS QUE NOS IMPULSAN', valuesP:'Los valores que dan forma a nuestra cultura, gu\u00edan nuestras decisiones y definen nuestras alianzas.',
-    meetTeamBadge:'CONOCE AL EQUIPO', meetTeamH2:'Conoce a nuestro equipo de expertos', meetTeamP:'Un grupo diverso de profesionales apasionados por su trabajo, trabajando juntos para llevarte a tu meta.',
-    portfolioBadge:'NUESTRO PORTAFOLIO', portfolioH1a:'DESCUBRE LOS PROYECTOS QUE HEMOS', portfolioH1b:'CREADO PARA NUESTROS CLIENTES',
+    cookieText:'Usamos cookies y tecnologías similares para que este sitio funcione, medir su uso y mostrarte publicidad relevante. Conoce más en nuestro', cookieLink:'Aviso de Privacidad', cookieAccept:'Aceptar cookies', cookieAria:'Aviso de cookies',
+    aboutH1:'NOSOTROS', aboutP:'Somos un equipo de marketing, ventas y atención que trabaja como parte del tuyo. Unimos estrategia, creatividad y tecnología con un solo objetivo: que tu negocio venda más.',
+    buffaloQuote:'"El búfalo no espera a que pase la tormenta: la cruza de frente. Así enfrentamos cada reto de crecimiento."',
+    whyBuffaloBadge:'POR QUÉ EL BÚFALO', whyBuffaloH2:'LA FILOSOFÍA DETRÁS DE CÓMO HACEMOS CRECER A LAS MARCAS',
+    whyBuffaloP1:'Cuando llega una tormenta, casi todos los animales huyen y terminan atrapados en ella más tiempo. El búfalo hace lo contrario: camina hacia ella, de frente, y por eso sale antes a cielo despejado.',
+    whyBuffaloP2:'En CONVEXIA trabajamos igual. Cuando las ventas se estancan o el mercado se complica, no esperamos a que pase: lo enfrentamos con estrategia, equipo y determinación para convertir el reto en crecimiento.',
+    valuesBadge:'NUESTROS VALORES', valuesH2:'LO QUE NOS MUEVE', valuesP:'Los principios que guían cómo trabajamos, cómo decidimos y cómo crecemos junto a cada cliente.',
+    meetTeamBadge:'CONOCE AL EQUIPO', meetTeamH2:'Las personas detrás de tus resultados', meetTeamP:'Especialistas en marketing, ventas y atención que trabajan juntos para que llegues a tu meta.',
+    portfolioBadge:'NUESTRO PORTAFOLIO', portfolioH1a:'MARCAS QUE CRECEN', portfolioH1b:'CON UN SISTEMA QUE VENDE',
     backBtn:'\u2b05 Volver',
   },
 };
